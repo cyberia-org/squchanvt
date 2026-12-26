@@ -1,0 +1,16 @@
+[package]
+name = "squchanvt-wasm"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "WebAssembly bindings for the @SquChanVT creator landing page"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+squchanvt-core = { path = "../squchanvt-core" }
+wasm-bindgen = "0.2"
+
+[package.metadata.wasm-pack.profile.release]
+wasm-opt = false

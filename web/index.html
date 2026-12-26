@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🌌 SquChanVT (@SquChanVT) — Space Cat VTuber &amp; Illustrator</title>
+  <meta name="description" content="Space Cat VTuber, digital illustrator & chaotic cozy streams — Official Rust + WASM creator landing page for @SquChanVT." />
+  <meta property="og:title" content="🌌 SquChanVT (@SquChanVT)" />
+  <meta property="og:description" content="Space Cat VTuber, freelance digital illustrator, IRL cooking chaos, reacts & gaming streams." />
+  <meta property="og:image" content="assets/avatar.jpg" />
+  <link rel="icon" href="assets/avatar.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="sparkle" aria-hidden="true">🌌</span>
+        <span>SquChanVT</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#featured">Featured</a>
+        <a href="#transmission">Space Cat Log</a>
+        <a href="#socials">Channels &amp; Socials</a>
+      </nav>
+      <span id="wasm-badge" class="wasm-badge" title="Runtime engine status">Loading WASM…</span>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="avatar-ring">
+        <img src="assets/avatar.jpg" alt="SquChanVT channel avatar" width="160" height="160" />
+      </div>
+      <div class="hero-copy">
+        <span class="handle-pill">@SquChanVT · Space Cat VTuber &amp; Illustrator</span>
+        <h1 id="hero-title">Space Cat VTuber, digital illustrator &amp; chaotic cozy streams</h1>
+        <p class="hero-sub">
+          Independent Hungarian EN VTuber orbiting from Switzerland — blending <strong>freestyle yapping</strong>,
+          <strong>IRL cam cooking chaos</strong>, internet &amp; gaming reacts, and <strong>freelance character illustration</strong>.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://youtube.com/@squchanvt" target="_blank" rel="noopener noreferrer">
+            ▶ Watch on YouTube
+          </a>
+          <a class="btn btn-secondary" href="https://www.twitch.tv/squchan" target="_blank" rel="noopener noreferrer">
+            📺 Live on Twitch
+          </a>
+          <a class="btn btn-ghost" href="https://twitter.com/SquChanVT" target="_blank" rel="noopener noreferrer">
+            𝕏 Follow @SquChanVT
+          </a>
+        </div>
+        <ul class="topic-pills" aria-label="Channel highlights">
+          <li>🐱 Space Cat VTuber</li>
+          <li>🎨 Digital Illustrator</li>
+          <li>🐙 IRL Cooking &amp; Reacts</li>
+          <li>⚡ GamerSupps Code: SQUCHAN</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="featured" class="section" aria-labelledby="featured-title">
+      <div class="section-head">
+        <div>
+          <h2 id="featured-title">Featured Uploads &amp; Space Cat VODs</h2>
+          <p class="section-sub">Filter recent videos, IRL streams, and Shorts powered by Rust + WebAssembly.</p>
+        </div>
+        <div class="watchlist-bar" aria-live="polite">
+          <span>Watchlist: <strong id="watchlist-count">0</strong> VODs (<strong id="watchlist-mins">0</strong> mins)</span>
+          <button id="clear-watchlist" class="btn-mini" type="button">Clear</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div id="tabs" class="tabs" role="tablist" aria-label="Video categories"></div>
+        <label class="search-wrap" for="search">
+          <span class="sr-only">Search videos</span>
+          <input id="search" type="search" placeholder="Search Zelda, Space Cat, cooking…" autocomplete="off" />
+        </label>
+      </div>
+
+      <div id="video-grid" class="video-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="transmission" class="section quest-section" aria-labelledby="transmission-title">
+      <div class="quest-card">
+        <div>
+          <span class="quest-kicker">Space Cat Orbital Log</span>
+          <h2 id="transmission-title">Today's Space Cat Transmission</h2>
+          <p id="transmission-text" class="quest-text">Receiving transmission…</p>
+        </div>
+        <button id="roll-transmission" class="btn btn-primary" type="button">Roll Transmission 🌌</button>
+      </div>
+    </section>
+
+    <section id="socials" class="section" aria-labelledby="socials-title">
+      <h2 id="socials-title">Channels &amp; Social Orbit</h2>
+      <p class="section-sub">Catch live Twitch streams, clips, ASMR, gaming VODs, and partner perks.</p>
+      <div class="social-grid">
+        <a class="social-card" href="https://youtube.com/@squchanvt" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">▶</span>
+          <div>
+            <strong>YouTube Main</strong>
+            <span>@SquChanVT · Clips &amp; Reacts</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://www.twitch.tv/squchan" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">📺</span>
+          <div>
+            <strong>Twitch</strong>
+            <span>twitch.tv/squchan · Live Streams</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://twitter.com/SquChanVT" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">𝕏</span>
+          <div>
+            <strong>Twitter / X</strong>
+            <span>@SquChanVT · Art &amp; Updates</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://www.youtube.com/@SquChanASMR" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">🎧</span>
+          <div>
+            <strong>YouTube ASMR</strong>
+            <span>@SquChanASMR · Cozy Audio</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://www.youtube.com/@SquChanTwitchVODs" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">🎮</span>
+          <div>
+            <strong>Gaming VODs</strong>
+            <span>@SquChanTwitchVODs · Full VODs</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://gamersupps.gg/squchan" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">⚡</span>
+          <div>
+            <strong>GamerSupps Partner</strong>
+            <span>Code: SQUCHAN · 10% OFF</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Community landing page for <a href="https://youtube.com/@squchanvt" target="_blank" rel="noopener noreferrer">@SquChanVT</a> · Built with Rust + WebAssembly by <a href="https://github.com/cyberia-org" target="_blank" rel="noopener noreferrer">cyberia-org</a>.</p>
+      <p>📊 <a href="./cocomo.html">COCOMO II.2000 Web Report</a> · <a href="https://github.com/cyberia-org/squchanvt/blob/main/docs/COCOMO-2000-REPORT.md" target="_blank" rel="noopener noreferrer">Markdown Report</a> · <a href="https://github.com/cyberia-org/squchanvt" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
