@@ -47,7 +47,8 @@ pub const VIDEOS: &[VideoEntry] = &[
         category: "Reacts & Commentary",
         published: "2026-12-26",
         duration_mins: 31,
-        summary: "Deep-dive reaction and spicy commentary on Twitch creator culture and platform shifts.",
+        summary:
+            "Deep-dive reaction and spicy commentary on Twitch creator culture and platform shifts.",
     },
     VideoEntry {
         id: 3,
